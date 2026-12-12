@@ -1,0 +1,4 @@
+﻿  Tort.cpp
+C:\Users\szila\Downloads\Lab4_Operators\Lab4_Operators\Tort.cpp(212,1): warning C4172: returning address of local variable or temporary : regi
+C:\Users\szila\Downloads\Lab4_Operators\Lab4_Operators\Tort.cpp(225,1): warning C4172: returning address of local variable or temporary : regi
+  Lab4_Operators.vcxproj -> C:\Users\szila\Downloads\Lab4_Operators\x64\Debug\Lab4_Operators.exe
